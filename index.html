@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramesh Tard | Professional Video Editor</title>
+    <meta name="description" content="Portfolio of Ramesh Tard, a professional video editor specializing in cinematic storytelling and visual effects.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons (Wait for FontAwesome or use SVG directly) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">RT<span class="highlight">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="sub-headline">Visual Storyteller</h2>
+            <h1 class="headline glitch" data-text="RAMESH TARD">RAMESH TARD</h1>
+            <p class="description">Turning raw footage into cinematic masterpieces. Professional Video Editor & VFX Artist.</p>
+            <div class="cta-buttons">
+                <a href="#work" class="btn btn-primary">View Portfolio</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <!-- Abstract Film Strip / Animation Container -->
+            <div class="film-strip-container">
+                <div class="film-strip"></div>
+                <div class="film-strip"></div>
+                <div class="film-strip"></div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work/Portfolio Section -->
+    <section id="work" class="section">
+        <div class="container">
+            <h2 class="section-title" data-scroll>Selected Works<span class="dot">.</span></h2>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-scroll>
+                    <div class="portfolio-thumb">
+                        <div class="thumb-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&q=80&w=1000" alt="Cinematic Travel Edit">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Neon Nights - Travel Vlog</h3>
+                        <p>Cinematic Color Grading & Sound Design</p>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-scroll>
+                    <div class="portfolio-thumb">
+                        <div class="thumb-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1574717432707-c252f75914e5?auto=format&fit=crop&q=80&w=1000" alt="Tech Review Edit">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Future Tech - Product Review</h3>
+                        <p>Motion Graphics & Fast Paced Editing</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-scroll>
+                    <div class="portfolio-thumb">
+                        <div class="thumb-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1518972559570-7cc1309f3229?auto=format&fit=crop&q=80&w=1000" alt="Music Video">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Echoes - Music Video</h3>
+                        <p>VFX & Rhythm Editing</p>
+                    </div>
+                </div>
+
+                 <!-- Project 4 -->
+                 <div class="portfolio-item" data-scroll>
+                    <div class="portfolio-thumb">
+                        <div class="thumb-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&q=80&w=1000" alt="Documentary">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>The Artisan - Documentary</h3>
+                        <p>Narrative Assembly & Audio Mixing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section dark-bg">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-scroll>
+                   <div class="image-frame">
+                       <!-- Placeholder for user image, abstract for now -->
+                       <div class="placeholder-avatar">RT</div>
+                   </div>
+                </div>
+                <div class="about-text" data-scroll>
+                    <h2 class="section-title">About Me<span class="dot">.</span></h2>
+                    <p class="highlight-text">I don't just cut video; I craft emotions.</p>
+                    <p>With over 5 years of experience in Adobe Premiere Pro, After Effects, and DaVinci Resolve, I specialize in creating high-impact visuals that tell a compelling story.</p>
+                    
+                    <div class="skills-container">
+                        <div class="skill-tag">Premiere Pro</div>
+                        <div class="skill-tag">After Effects</div>
+                        <div class="skill-tag">DaVinci Resolve</div>
+                        <div class="skill-tag">Sound Design</div>
+                        <div class="skill-tag">Color Grading</div>
+                        <div class="skill-tag">VFX</div>
+                    </div>
+
+                    <div class="stats-row">
+                        <div class="stat">
+                            <span class="number" data-target="150">0</span>+
+                            <span class="label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number" data-target="5">0</span>+
+                            <span class="label">Years Exp</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number" data-target="100">0</span>%
+                            <span class="label">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Workflow (Optional but good) -->
+    <section id="services" class="section">
+         <div class="container">
+            <h2 class="section-title center" data-scroll>My Workflow<span class="dot">.</span></h2>
+            <div class="workflow-steps">
+                <div class="step" data-scroll>
+                    <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+                    <h3>Consultation</h3>
+                    <p>Understanding your vision and objectives.</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-scroll>
+                    <div class="step-icon"><i class="fa-solid fa-scissors"></i></div>
+                    <h3>Editing</h3>
+                    <p>Crafting the narrative, cutting, and pacing.</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-scroll>
+                    <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>Polishing</h3>
+                    <p>Color grading, sound design, and VFX.</p>
+                </div>
+            </div>
+         </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-wrapper" data-scroll>
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Create<span class="dot">.</span></h2>
+                    <p>Ready to elevate your content? Drop me a message and let's get to work.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>hello@rameshtard.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Worldwide Remote</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="" disabled selected>Project Type</option>
+                            <option value="music">Music Video</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="vlog">YouTube/Vlog</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell me about your project" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 Ramesh Tard. All rights reserved.</p>
+            <p>Designed with <i class="fa-solid fa-heart accent-color"></i> by Antigravity</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
